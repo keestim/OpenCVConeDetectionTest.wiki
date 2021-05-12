@@ -7,15 +7,15 @@
 * all words in name must have capitals
 * i.e. ConeDetector or VideoSource
 
-##Private Fields:
+## Private Fields:
 * Same convention as Variable Naming, expect as a f in front
 * i.e. fminimum_hull_size or fhsv_processor
 
-##Public Methods (or non class methods):
+## Public Methods (or non class methods):
 * Camel Case naming
 * i.e. getDepthFrame() or getMaxValue()
 
-##Private Methods:
+## Private Methods:
 * Same as for Public Methods, except add "__" infront, to indicate it's a private method
 * i.e. __processImg() or 
 
