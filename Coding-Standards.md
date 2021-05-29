@@ -1,5 +1,5 @@
 # Information/Background:
-* Watch: [Python Private Field/Methods](https://www.youtube.com/watch?v=ALZmCy2u0jQ)
+* Watch: [Python Private Fields/Methods](https://www.youtube.com/watch?v=ALZmCy2u0jQ)
 
 # Variable Naming:
 * underscores to separate each word:
