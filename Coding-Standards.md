@@ -1,3 +1,6 @@
+# Information/Background:
+* Watch: [Python Private Field/Methods](https://www.youtube.com/watch?v=ALZmCy2u0jQ)
+
 # Variable Naming:
 * underscores to separate each word:
 * i.e. generate_frame_lock or current_frame
