@@ -22,6 +22,6 @@
 * Same as for Public Methods, except add "__" infront, to indicate it's a private method
 * i.e. __processImg() or 
 
-
-
-
+# Other
+## Line Length:
+* Limit line length to 120 characters
