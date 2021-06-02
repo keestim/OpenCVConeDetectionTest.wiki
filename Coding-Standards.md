@@ -25,3 +25,6 @@
 # Other
 ## Line Length:
 * Limit line length to 120 characters
+
+## Formatting
+* USE TABS **NOT** SPACES
