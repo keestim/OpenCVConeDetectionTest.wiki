@@ -28,3 +28,8 @@
 
 ## Formatting
 * USE TABS **NOT** SPACES
+
+## Method/Function/Constructor Parameters
+* **NEVER** pass in a boolean, create a enum to accomplish this functionality
+* The use on an enum will make reading the significantly easier, as another develop won't need to guess what True or False means
+
